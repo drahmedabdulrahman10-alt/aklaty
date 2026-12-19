@@ -19,13 +19,22 @@ android {
   }
 
   // Signing configuration for Aklaty — by Ahmed Abdelrahman.
+  // Uses KEYSTORE_PATH (or ./my-upload-key.jks) with STORE_PASSWORD & KEY_PASSWORD when present;
+  // otherwise falls back to the local debug keystore so a minified release APK can still be built.
+  val releaseKeystoreFile = file(System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks")
+  val hasReleaseSigning =
+    releaseKeystoreFile.exists() &&
+      !System.getenv("STORE_PASSWORD").isNullOrBlank() &&
+      !System.getenv("KEY_PASSWORD").isNullOrBlank()
+
   signingConfigs {
-    create("release") {
-      val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
-      storeFile = file(keystorePath)
-      storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "upload"
-      keyPassword = System.getenv("KEY_PASSWORD")
+    if (hasReleaseSigning) {
+      create("release") {
+        storeFile = releaseKeystoreFile
+        storePassword = System.getenv("STORE_PASSWORD")
+        keyAlias = System.getenv("KEY_ALIAS") ?: "upload"
+        keyPassword = System.getenv("KEY_PASSWORD")
+      }
     }
     create("debugConfig") {
       storeFile = file("${rootDir}/debug.keystore")
@@ -35,20 +44,20 @@ android {
     }
   }
 
+  val fallbackSigning =
+    if (file("${rootDir}/debug.keystore").exists()) signingConfigs.getByName("debugConfig")
+    else signingConfigs.getByName("debug")
+
   buildTypes {
     release {
       isCrunchPngs = false
       isMinifyEnabled = true
       isShrinkResources = true
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-      signingConfig = signingConfigs.getByName("release")
+      signingConfig = signingConfigs.findByName("release") ?: fallbackSigning
     }
     debug {
-      // Use the project debug keystore when present; otherwise fall back to the default
-      // Android debug keystore so the project builds on any machine.
-      if (file("${rootDir}/debug.keystore").exists()) {
-        signingConfig = signingConfigs.getByName("debugConfig")
-      }
+      signingConfig = fallbackSigning
     }
   }
   compileOptions {

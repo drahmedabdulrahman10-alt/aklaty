@@ -27,7 +27,13 @@
 
 ## توقيع نسخة الإصدار (Release)
 
-تُوقَّع نسخة الإصدار بملف `my-upload-key.jks` في جذر المشروع (أو المسار المحدد في `KEYSTORE_PATH`)، مع متغيرات البيئة `STORE_PASSWORD` و`KEY_PASSWORD`.
+لبناء نسخة إصدار مصغّرة:
+
+```bash
+./gradlew assembleRelease
+```
+
+بدون إعداد مفتاح توقيع، تُوقَّع نسخة الإصدار تلقائياً بمفتاح التطوير المحلي (مناسبة للتثبيت المباشر على الجهاز). وعند النشر على متجر Google Play، اضبط `KEYSTORE_PATH` (الافتراضي `my-upload-key.jks`) و`STORE_PASSWORD` و`KEY_ALIAS` و`KEY_PASSWORD`.
 
 ---
 
@@ -54,10 +60,11 @@
 
 ```bash
 ./gradlew assembleDebug
+./gradlew assembleRelease
 ./gradlew testDebugUnitTest
 ```
 
-Release signing uses `KEYSTORE_PATH` (default `./my-upload-key.jks`), `STORE_PASSWORD`, and `KEY_PASSWORD`. Keystores and APKs are excluded from version control.
+Without a release keystore configured, `assembleRelease` falls back to the local debug keystore (suitable for direct personal installation). For Google Play publishing, set `KEYSTORE_PATH` (default `./my-upload-key.jks`), `STORE_PASSWORD`, `KEY_ALIAS`, and `KEY_PASSWORD`. Keystores and APKs are excluded from version control.
 
 ---
 
