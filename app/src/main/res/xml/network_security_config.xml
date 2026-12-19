@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext is permitted so a self-hosted OpenAI-compatible router (e.g. FreeLLMAPI on the
+  user's PC at http://192.168.x.x:3001/v1) can be reached. The app itself only allows plain
+  HTTP to the device or private LAN addresses (UserSettings.isValidCustomBaseUrl); Gemini
+  and every public host stay HTTPS-only in code.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

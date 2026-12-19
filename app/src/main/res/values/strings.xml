@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أكلتي</string>
+    <string name="app_tagline">يومك الصحي بسهولة</string>
+    <string name="app_developer_credit">تطوير: أحمد عبد الرحمن</string>
+    <string name="tab_today">اليوم</string>
+    <string name="tab_my_foods">أكلاتي</string>
+    <string name="tab_suggestions">اقترح لي</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="big_visual_mode">أيقونات كبيرة</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_speak_calories">قراءة السعرات المتبقية بالصوت</string>
+    <string name="cd_speak_meal">قراءة الوجبة المقترحة بالصوت</string>
+    <string name="cd_empty_plate">طبق فارغ لا توجد وجبات مسجلة اليوم</string>
+    <string name="cd_previous_day">اليوم السابق</string>
+    <string name="cd_next_day">اليوم التالي</string>
+    <string name="cd_delete_entry">حذف الوجبة</string>
+    <string name="cd_edit_food">تعديل الأكلة</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_toggle_key_visibility">إظهار أو إخفاء المفتاح</string>
+    <string name="cd_water_minus">نقص كوب مياه</string>
+    <string name="cd_water_plus">زود كوب مياه</string>
+    <string name="cd_decrease_grams">نقص الكمية</string>
+    <string name="cd_increase_grams">زود الكمية</string>
+    <string name="cd_remove_item">حذف الصنف</string>
+
+    <!-- Today Screen -->
+    <string name="today_goal">الهدف</string>
+    <string name="today_consumed">المستهلك</string>
+    <string name="today_percent">النسبة</string>
+    <string name="today_kcal_unit">سعر</string>
+    <string name="today_status_great">ممتاز</string>
+    <string name="today_status_over">تجاوز</string>
+    <string name="today_quick_log_title">تسجيل سريع من أكلاتك</string>
+    <string name="today_tap_to_log">كل أكلاتي</string>
+    <string name="today_voice_log_title">🎙️ سجّل بالصوت</string>
+    <string name="today_voice_log_subtitle">قول أكلت إيه بالمصري</string>
+    <string name="today_snap_log_title">📷 صوّر الطبق</string>
+    <string name="today_snap_log_subtitle">تقدير سريع بالكاميرا</string>
+    <string name="today_ai_setup_title">التسجيل بالصوت 🎙️ أو صورة الطبق 📷</string>
+    <string name="today_ai_setup_subtitle">اختياري: فعّل الذكاء الاصطناعي (Gemini أو مزود مخصص) من الإعدادات</string>
+    <string name="today_empty_meals_title">لسه مسجّلتش وجبات لليوم ده</string>
+    <string name="today_empty_meals_subtitle">اضغط على أي أكلة من الشريط السريع فوق أو افتح أكلاتك وسجّل أول وجبة.</string>
+    <string name="today_choose_from_foods">اختار من أكلاتي</string>
+    <string name="today_label_today">النهاردة</string>
+    <string name="today_label_yesterday">امبارح</string>
+    <string name="today_label_history">السجل</string>
+    <string name="today_label_hide_history">إخفاء السجل</string>
+    <string name="today_protein_title">البروتين اليومي</string>
+    <string name="today_water_title">شرب المياه</string>
+    <string name="today_badge_estimated">تقديري</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_daily_targets_title">🎯 أهدافك اليومية</string>
+    <string name="settings_kcal_label">السعرات اليومية</string>
+    <string name="settings_protein_label">البروتين اليومي</string>
+    <string name="settings_gram_unit">جم</string>
+    <string name="settings_save_goals">حفظ الأهداف</string>
+    <string name="settings_calculator_title">حاسبة السعرات (Mifflin-St Jeor)</string>
+    <string name="settings_apply_calculator">طبّق الأهداف المحسوبة بضغطة واحدة</string>
+    <string name="settings_ai_title">إعدادات الذكاء الاصطناعي (اختياري — مفتاحك الخاص)</string>
+    <string name="settings_gemini_title">إعدادات Gemini AI (اختياري — مفتاحك الخاص)</string>
+    <string name="settings_gemini_privacy_note">المفتاح بيتحفظ مشفّر على موبايلك بس ومش بيتبعت غير لمزود الذكاء الاصطناعي اللي تختاره، ولا يتصدر في النسخة الاحتياطية.</string>
+    <string name="settings_api_key_label">مفتاح Gemini API Key</string>
+    <string name="settings_model_label">اسم الموديل (Model)</string>
+    <string name="settings_save">حفظ</string>
+    <string name="settings_test_key">اختبار الاتصال</string>
+    <string name="settings_testing_key">جاري الاختبار…</string>
+    <string name="settings_accessibility_title">👁️ سهولة الاستخدام والعرض</string>
+    <string name="settings_big_mode_title">وضع الأيقونات الكبيرة</string>
+    <string name="settings_big_mode_subtitle">تكبير الأيقونات وأسماء الأكلات وأرقام السعرات لقراءة أسهل</string>
+    <string name="settings_show_protein_title">إظهار شريط البروتين</string>
+    <string name="settings_show_protein_subtitle">عرض متابعة البروتين اليومي في صفحة اليوم</string>
+    <string name="settings_show_water_title">إظهار متتبع شرب المياه (8 أكواب)</string>
+    <string name="settings_show_water_subtitle">متابعة شرب المياه بضغطة واحدة في صفحة اليوم</string>
+    <string name="settings_backup_title">💾 النسخ الاحتياطي والبيانات المحلية</string>
+    <string name="settings_backup_subtitle">كل بياناتك محفوظة 100% على جهازك بدون إنترنت وبدون حساب.</string>
+    <string name="settings_export_json">تصدير JSON</string>
+    <string name="settings_import_json">استعادة JSON</string>
+    <string name="settings_clear_day">مسح سجل %1$s</string>
+    <string name="settings_reset_foods">أكلات افتراضية</string>
+    <string name="settings_error_kcal_range">من فضلك أدخل هدف سعرات صحيح بين 800 و 6000 سعر</string>
+    <string name="settings_error_protein_range">من فضلك أدخل هدف بروتين صحيح بين 20 و 400 جرام</string>
+    <string name="settings_error_invalid_model">اسم الموديل غير صالح — استخدم حروف إنجليزية وأرقام فقط مثل gemini-3.8-flash</string>
+
+    <!-- AI Log Modals -->
+    <string name="ai_voice_modal_title">🎙️ سجّل بالصوت</string>
+    <string name="ai_snap_modal_title">📷 صوّر الطبق</string>
+    <string name="ai_review_items_title">راجع الأصناف قبل التسجيل</string>
+    <string name="ai_estimated_badge">قيمة تقديرية</string>
+    <string name="ai_retry_button">إعادة</string>
+    <string name="ai_camera_button">الكاميرا</string>
+    <string name="ai_gallery_button">من المعرض</string>
+    <string name="ai_analyze_text_button">حلّل الوجبة بالذكاء الاصطناعي</string>
+    <string name="ai_analyzing_photo">جاري تحليل الطبق وتقدير السعرات…</string>
+    <string name="ai_analyzing_voice">الذكاء الاصطناعي بيحلّل وجبتك…</string>
+    <string name="ai_save_to_my_foods">احفظه في أكلاتي للمرات الجاية</string>
+    <string name="toast_undo">تراجع</string>
+    <string name="settings_unsaved_changes">يوجد تعديلات غير محفوظة</string>
+</resources>
